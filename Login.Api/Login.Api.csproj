@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup><PackageReference Include="MySqlConnector" Version="2.4.0" /></ItemGroup>
+  <Target Name="BuildAngular" BeforeTargets="BeforeBuild" Condition="'$(DesignTimeBuild)' != 'true'">
+    <Exec WorkingDirectory="$(MSBuildProjectDirectory)/../Login.Client" Command="npm install --no-audit --no-fund" Condition="!Exists('$(MSBuildProjectDirectory)/../Login.Client/node_modules/.bin/ng.cmd') And !Exists('$(MSBuildProjectDirectory)/../Login.Client/node_modules/.bin/ng')" />
+    <Exec WorkingDirectory="$(MSBuildProjectDirectory)/../Login.Client" Command="npm run build" />
+    <ItemGroup><AngularFiles Include="$(MSBuildProjectDirectory)/../Login.Client/dist/login-client/browser/**/*" /></ItemGroup>
+    <Copy SourceFiles="@(AngularFiles)" DestinationFiles="@(AngularFiles->'$(MSBuildProjectDirectory)/wwwroot/%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

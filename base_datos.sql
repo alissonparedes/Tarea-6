@@ -1,0 +1,4 @@
+CREATE DATABASE IF NOT EXISTS login_demo CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE login_demo;
+CREATE TABLE IF NOT EXISTS usuarios (id INT AUTO_INCREMENT PRIMARY KEY, usuario VARCHAR(80) NOT NULL UNIQUE, clave_hash VARCHAR(200) NOT NULL);
+INSERT INTO usuarios (usuario, clave_hash) VALUES ('admin','8f5b594ee5d67eb460eb85a3bf86f274:92a4475efebef66270fb67e1e5728a2d1a73a6960a596e8fa8a784a9fb56bfab') ON DUPLICATE KEY UPDATE clave_hash=VALUES(clave_hash);

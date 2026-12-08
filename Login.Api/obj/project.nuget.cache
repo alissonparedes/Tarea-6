@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "KzDXjOTqFbM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\paoda\\Documents\\Sexto_ejercicios\\LoginAngularNet\\Login.Api\\Login.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\paoda\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\paoda\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\paoda\\.nuget\\packages\\mysqlconnector\\2.4.0\\mysqlconnector.2.4.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "El paquete \"MySqlConnector\" 2.4.0 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-473q-m89c-ghf8",
+      "projectPath": "C:\\Users\\paoda\\Documents\\Sexto_ejercicios\\LoginAngularNet\\Login.Api\\Login.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\paoda\\Documents\\Sexto_ejercicios\\LoginAngularNet\\Login.Api\\Login.Api.csproj",
+      "libraryId": "MySqlConnector",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

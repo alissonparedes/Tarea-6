@@ -1,0 +1,31 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Login.Api", "Login.Api\Login.Api.csproj", "{B311938E-24F3-438D-A911-16247F59A101}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Login.Client", "Login.Client", "{B311938E-24F3-438D-A911-16247F59A102}"
+	ProjectSection(SolutionItems) = preProject
+		Login.Client\tsconfig.json = Login.Client\tsconfig.json
+		Login.Client\proxy.conf.json = Login.Client\proxy.conf.json
+		Login.Client\package.json = Login.Client\package.json
+		Login.Client\angular.json = Login.Client\angular.json
+		Login.Client\src\index.html = Login.Client\src\index.html
+		Login.Client\src\main.ts = Login.Client\src\main.ts
+		Login.Client\src\styles.css = Login.Client\src\styles.css
+		Login.Client\src\app\app.component.html = Login.Client\src\app\app.component.html
+		Login.Client\src\app\app.component.ts = Login.Client\src\app\app.component.ts
+	EndProjectSection
+EndProject
+Global
+ GlobalSection(SolutionConfigurationPlatforms) = preSolution
+  Debug|Any CPU = Debug|Any CPU
+  Release|Any CPU = Release|Any CPU
+ EndGlobalSection
+ GlobalSection(ProjectConfigurationPlatforms) = postSolution
+  {B311938E-24F3-438D-A911-16247F59A101}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+  {B311938E-24F3-438D-A911-16247F59A101}.Debug|Any CPU.Build.0 = Debug|Any CPU
+  {B311938E-24F3-438D-A911-16247F59A101}.Release|Any CPU.ActiveCfg = Release|Any CPU
+  {B311938E-24F3-438D-A911-16247F59A101}.Release|Any CPU.Build.0 = Release|Any CPU
+ EndGlobalSection
+EndGlobal
